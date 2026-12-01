@@ -1,2 +1,4 @@
 .venv/
 .openidea/
+lectures/makemore/data/
+lectures/makemore/checkpoints/
